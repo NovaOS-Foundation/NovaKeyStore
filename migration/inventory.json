@@ -1,0 +1,258 @@
+{
+  "base": "23a80e9e43ec57871b0205628e01f20d03eb3257",
+  "catalogue": {
+    "blob": "97c465bdc5c088420f891eef9f3dc815ccb70286",
+    "bytes": 316523,
+    "mode": "100644",
+    "sha256": "1bf0929bdb3e70ed62ba942cd6b4d76d03285ea222134ecd20397d4f06dfc822"
+  },
+  "contracts_sha256": "da305086e11d6fb836dd20d72bd2e35cebf72ba82bdb6c6f7bca68122b2dd43d",
+  "evidence_readers": [
+    "identity.crypto",
+    "keystore.audit",
+    "keystore.authorize",
+    "keystore.backup",
+    "keystore.describe",
+    "keystore.destroy",
+    "keystore.expire",
+    "keystore.generate",
+    "keystore.list",
+    "keystore.providers",
+    "keystore.read",
+    "keystore.receipt",
+    "keystore.recover",
+    "keystore.revoke",
+    "keystore.rotate",
+    "keystore.use"
+  ],
+  "files": {
+    "novaOS/LICENSE": {
+      "blob": "310b65a882da6d496a5ebf496459023c9a3183e4",
+      "bytes": 1066,
+      "mode": "100644",
+      "sha256": "1134998247160f8e550e00d45ff2f4fad6a3d528418e761698223c31a6f9648d"
+    },
+    "novaOS/docs/novakeystore/contrat.en.md": {
+      "blob": "73d6e980c30ae30229c37313fffc7d8812cbfb56",
+      "bytes": 13496,
+      "mode": "100644",
+      "sha256": "3e6ab71c941425c9c8eb8cf59bb34bfdb131d433517ba06698b1c50143388ce6"
+    },
+    "novaOS/docs/novakeystore/contrat.fr.md": {
+      "blob": "111f67416ed3b04abac41c75d196c7f7af217d71",
+      "bytes": 15890,
+      "mode": "100644",
+      "sha256": "d9f7a71eb38462661744b9a4c461302ff8d45aa2db28f59b4f14ea30932392dd"
+    }
+  },
+  "history_sha256": "d5a67e3583aac6354fe4e67454a2968a9cd86569b299ce84647ce74c98949fbf",
+  "lateral_sources": [
+    "797c132921feaceb7b5c10dbf0b5c0b65bac5e02",
+    "cc4f80099881c580d7c8d3632b55a0ee641fa7be"
+  ],
+  "links": {
+    "novaOS/docs/novakeystore/contrat.en.md": {
+      "external_not_checked": [
+        "https://www.trustedcomputinggroup.org/resources/documents/tpm-library-specification",
+        "https://developer.android.com/privacy-and-security/keystore",
+        "https://source.android.com/docs/security/features/keystore/attestation"
+      ],
+      "git": {
+        "../api-publiques/contrat.en.md": {
+          "blob": "40100fb27cfb2c0a8a8553ff9eeb48274b02fa16",
+          "bytes": 11240,
+          "mode": "100644",
+          "sha256": "fdd1a7251624d9b35db104e58f3f4047b6975aeec4462fdc65961839d71cddc3",
+          "shipped": false,
+          "target": "novaOS/docs/api-publiques/contrat.en.md"
+        },
+        "contrat.fr.md": {
+          "blob": "111f67416ed3b04abac41c75d196c7f7af217d71",
+          "bytes": 15890,
+          "mode": "100644",
+          "sha256": "d9f7a71eb38462661744b9a4c461302ff8d45aa2db28f59b4f14ea30932392dd",
+          "shipped": true,
+          "target": "novaOS/docs/novakeystore/contrat.fr.md"
+        },
+        "https://github.com/NaviStorm/NovaOS/blob/5216a8008ffb96a18d2df03f228acb9d10bd2bce/novaFS/docs/novafs-recovery.md": {
+          "blob": "e77656a2a4bab2e1b07b26ed5e1b6c99591a4cea",
+          "bytes": 25521,
+          "mode": "100644",
+          "sha256": "31bd23a48247e0e1f78b521e1b14976ac0e2fbef4c366e98546d9bcb9c0b0c2c"
+        }
+      }
+    },
+    "novaOS/docs/novakeystore/contrat.fr.md": {
+      "external_not_checked": [
+        "https://www.trustedcomputinggroup.org/resources/documents/tpm-library-specification",
+        "https://developer.android.com/privacy-and-security/keystore",
+        "https://source.android.com/docs/security/features/keystore/attestation"
+      ],
+      "git": {
+        "../api-publiques/contrat.fr.md": {
+          "blob": "e1d44846a2110238c59628c187b7629c31272869",
+          "bytes": 13315,
+          "mode": "100644",
+          "sha256": "0966ab260e822e03f64dc79a8fab4a7172f1cbab0a1b15e2b47a52f78ea1c6e0",
+          "shipped": false,
+          "target": "novaOS/docs/api-publiques/contrat.fr.md"
+        },
+        "contrat.en.md": {
+          "blob": "73d6e980c30ae30229c37313fffc7d8812cbfb56",
+          "bytes": 13496,
+          "mode": "100644",
+          "sha256": "3e6ab71c941425c9c8eb8cf59bb34bfdb131d433517ba06698b1c50143388ce6",
+          "shipped": true,
+          "target": "novaOS/docs/novakeystore/contrat.en.md"
+        },
+        "https://github.com/NaviStorm/NovaOS/blob/5216a8008ffb96a18d2df03f228acb9d10bd2bce/novaFS/docs/novafs-recovery.md": {
+          "blob": "e77656a2a4bab2e1b07b26ed5e1b6c99591a4cea",
+          "bytes": 25521,
+          "mode": "100644",
+          "sha256": "31bd23a48247e0e1f78b521e1b14976ac0e2fbef4c366e98546d9bcb9c0b0c2c"
+        }
+      }
+    }
+  },
+  "notice": "novaOS/LICENSE",
+  "operations": {
+    "authorize": {
+      "api": "proposal:keystore.authorize",
+      "authority": "key.policy.delegate",
+      "en_position": 6,
+      "fr_position": 6,
+      "id": "keystore.authorize"
+    },
+    "backup": {
+      "api": "proposal:keystore.backup",
+      "authority": "key.backup",
+      "en_position": 11,
+      "fr_position": 11,
+      "id": "keystore.backup"
+    },
+    "describe": {
+      "api": "proposal:keystore.describe",
+      "authority": "key.metadata.read",
+      "en_position": 1,
+      "fr_position": 1,
+      "id": "keystore.describe"
+    },
+    "destroy": {
+      "api": "proposal:keystore.destroy",
+      "authority": "key.destroy",
+      "en_position": 13,
+      "fr_position": 13,
+      "id": "keystore.destroy"
+    },
+    "expire": {
+      "api": "proposal:keystore.expire",
+      "authority": "key.policy / clock.trusted",
+      "en_position": 10,
+      "fr_position": 10,
+      "id": "keystore.expire"
+    },
+    "generate": {
+      "api": "proposal:keystore.generate",
+      "authority": "key.create",
+      "en_position": 5,
+      "fr_position": 5,
+      "id": "keystore.generate"
+    },
+    "list": {
+      "api": "proposal:keystore.list",
+      "authority": "key.view",
+      "en_position": 2,
+      "fr_position": 2,
+      "id": "keystore.list"
+    },
+    "providers": {
+      "api": "proposal:keystore.providers",
+      "authority": "key.assurance.read",
+      "en_position": 3,
+      "fr_position": 3,
+      "id": "keystore.providers"
+    },
+    "read": {
+      "api": "proposal:keystore.read",
+      "authority": "key.public.read / secret.read",
+      "en_position": 4,
+      "fr_position": 4,
+      "id": "keystore.read"
+    },
+    "receipt": {
+      "api": "proposal:keystore.receipt",
+      "authority": "key.ticket.collect",
+      "en_position": 15,
+      "fr_position": 15,
+      "id": "keystore.receipt"
+    },
+    "recover": {
+      "api": "proposal:keystore.recover",
+      "authority": "key.recover",
+      "en_position": 12,
+      "fr_position": 12,
+      "id": "keystore.recover"
+    },
+    "revoke": {
+      "api": "proposal:keystore.revoke",
+      "authority": "key.revoke",
+      "en_position": 9,
+      "fr_position": 9,
+      "id": "keystore.revoke"
+    },
+    "rotate": {
+      "api": "proposal:keystore.rotate",
+      "authority": "key.rotate",
+      "en_position": 8,
+      "fr_position": 8,
+      "id": "keystore.rotate"
+    },
+    "use": {
+      "api": "proposal:keystore.use",
+      "authority": "key.use.operation",
+      "en_position": 7,
+      "fr_position": 7,
+      "id": "keystore.use"
+    },
+    "watch": {
+      "api": "proposal:keystore.watch",
+      "authority": "key.audit.read",
+      "en_position": 14,
+      "fr_position": 14,
+      "id": "keystore.audit"
+    }
+  },
+  "prior_notice": "ded57a4734ba3d008b819e57821ed87afd6c9807:LICENSE",
+  "projection": "8262966181de767859a74d637e6228d1f2bed515",
+  "reasons": {
+    "outside": 32,
+    "projected": 3,
+    "unchanged": 628
+  },
+  "register": {
+    "blob": "d00c0ab7753a095bb5617761b550fbad72f64720",
+    "bytes": 108346,
+    "mode": "100644",
+    "sha256": "d1755031c0b71e6fe035f218cd2519e782c193033257b798cb03d20d1af27d1f"
+  },
+  "reused_08C": {
+    "manifest": "984fb0735780eecaf6424c05139947c40b9297d1c37a1a176dba2be58f193cde",
+    "proof": "components/raccordement/novaauth/retrait/evidence/abi.txt",
+    "replayed": false,
+    "sha256": "6f56c505ba459554f6c9cc001facea6f849a3110d6a7dce713b05cd27dc2d63b"
+  },
+  "sdk_notice_owner_commit": "df8e59aafca7ca75aa57413f09644721fd7a99ec",
+  "status": {
+    "abi": "IPC-proposed",
+    "docs_en": "design",
+    "docs_fr": "design",
+    "implementation": "proposed",
+    "native_selectors": "-",
+    "owner": "NovaKeyStore",
+    "qualification": "not-run",
+    "stability": "design",
+    "target": "pre-v0.30.0"
+  },
+  "tree": "37acfc4dd97135f2b70acd5d61c85b91293179ab",
+  "with_notice_sha256": "244ed8633d5f4d2f6b32b408b29d62f2775528edd4cdd210f867de3691e25cc7"
+}
